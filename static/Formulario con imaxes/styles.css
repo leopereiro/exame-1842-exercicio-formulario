@@ -1,0 +1,29 @@
+h1 {
+  text-decoration: underline;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  width: 30px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+}
+
+form {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.caixa {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+}
